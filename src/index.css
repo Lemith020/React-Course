@@ -1,31 +1,21 @@
-.card{
-  border: 1px solid  hsl(0, 0%, 80%);
-  border-radius: 10px;
-  box-shadow:5px 5px 5px hsla(0, 0%, 0%, 0.1);
-  padding: 20px;
-  margin:10px;
-  text-align: center;
-  max-width:250px;
-  display:inline-block;
+.welcome-message{
+  font-size:2.eem;
+  background-color: lightgreen;
+  color:white;
+  padding:10px;
+  border-radius:5px;
+  margin: 0;
 
 
 }
 
-.card .card-image{
-  max-width:60%;
-  height:auto;
-  border-radius:50%;
-  margin-bottom:10px;
-}
+.login-prompt{
 
-.card .card-title{
-  font-family:60%;
-  margin:0;
-  color:black;
+  font-size:2.eem;
+  background-color: red;
+  color:white;
+  padding:10px;
+  border-radius:5px;
+  margin: 0;
 
-}
-
-.card .card-text{
-  font-family:Arial , sans-serif;
-  color:hsl(0, 0%, 50%);
 }

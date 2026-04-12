@@ -1,4 +1,4 @@
-import Card from './Card.jsx'
+import UserGreeting from  "./UserGreeting.jsx"
 
 
 
@@ -6,12 +6,14 @@ import Card from './Card.jsx'
 function App() {
 
     return(
-      <>
-        <Card />
-        <Card />
-        <Card />
-    </>
-    
+
+
+   <>
+
+
+<UserGreeting isLoggedIn={false} username="Lemith's Code"/>
+
+   </>
 
 
     );
