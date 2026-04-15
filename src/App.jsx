@@ -1,4 +1,5 @@
-import UserGreeting from  "./UserGreeting.jsx"
+import Button  from "./Button.jsx"
+import ProfilePicture from "./ProfilePicture.jsx";
 
 
 
@@ -8,12 +9,11 @@ function App() {
     return(
 
 
-   <>
+   
 
+    <ProfilePicture/>
 
-<UserGreeting isLoggedIn={false} username="Lemith's Code"/>
-
-   </>
+   
 
 
     );
