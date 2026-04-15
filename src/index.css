@@ -5,13 +5,13 @@ body{
   justify-content:center;
   align-items:center;
 
-  /* 🔥 Gradient background */
+ 
   background: linear-gradient(135deg, #667eea, #764ba2);
 
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* 🔥 Glass effect card */
+
 .stopwatch{
   display:flex;
   flex-direction: column;
@@ -27,7 +27,7 @@ body{
   border: 1px solid rgba(255,255,255,0.2);
 }
 
-/* 🔥 Timer display */
+
 .display{
   font-size:5rem;
   font-family:monospace;
@@ -40,13 +40,13 @@ body{
   margin-bottom:30px;
 }
 
-/* 🔥 Buttons container */
+
 .controls{
   display:flex;
   gap:10px;
 }
 
-/* 🔥 Buttons style */
+
 .controls button{
   font-size:1.2rem;
   font-weight:bold;
@@ -61,7 +61,7 @@ body{
   transition: all 0.3s ease;
 }
 
-/* 🟢 Start */
+
 .start-button{
   background: linear-gradient(45deg, #00c853, #64dd17);
 }
@@ -70,7 +70,6 @@ body{
   box-shadow: 0 0 15px #00e676;
 }
 
-/* 🔴 Stop */
 .stop-button{
   background: linear-gradient(45deg, #d50000, #ff1744);
 }
@@ -79,7 +78,7 @@ body{
   box-shadow: 0 0 15px #ff5252;
 }
 
-/* 🔵 Reset */
+
 .reset-button{
   background: linear-gradient(45deg, #2962ff, #00b0ff);
 }
