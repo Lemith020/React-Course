@@ -1,45 +1,89 @@
 body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
 
-background-image:url(assets/background.jpg);
+  /* 🔥 Gradient background */
+  background: linear-gradient(135deg, #667eea, #764ba2);
 
-background-position:center;
-
-background-repeat: no-repeat;
-background-size: cover;
-background-attachment: fixed;
-margin:0;
-
-
-display:flex;
-justify-content:center;
-min-height:100vh;
-align-items: center;
-
-
-
-
-
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.clock-container{
+/* 🔥 Glass effect card */
+.stopwatch{
+  display:flex;
+  flex-direction: column;
+  align-items:center;
 
-  backdrop-filter:blur(5px);
-  width:100vw;
-  padding:10px 0;
+  padding:40px;
+  border-radius:25px;
 
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
 
-
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.2);
 }
 
-.clock{
+/* 🔥 Timer display */
+.display{
+  font-size:5rem;
+  font-family:monospace;
+  font-weight:bold;
+  color:white;
 
-color:white;
-font-size:6rem;
-font-weight:bold;
-font-family:monospace;
-text-shadow:30px 3px 5px hsla(0,0% ,0.75);
-text-align:center;
+  text-shadow: 0 0 4px rgba(255,255,255,0.4),
+               0 0 8px rgba(255,255,255,0.2);
 
+  margin-bottom:30px;
+}
 
+/* 🔥 Buttons container */
+.controls{
+  display:flex;
+  gap:10px;
+}
 
+/* 🔥 Buttons style */
+.controls button{
+  font-size:1.2rem;
+  font-weight:bold;
+  padding:12px 20px;
+  min-width:110px;
+
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  color:white;
+
+  transition: all 0.3s ease;
+}
+
+/* 🟢 Start */
+.start-button{
+  background: linear-gradient(45deg, #00c853, #64dd17);
+}
+.start-button:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #00e676;
+}
+
+/* 🔴 Stop */
+.stop-button{
+  background: linear-gradient(45deg, #d50000, #ff1744);
+}
+.stop-button:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff5252;
+}
+
+/* 🔵 Reset */
+.reset-button{
+  background: linear-gradient(45deg, #2962ff, #00b0ff);
+}
+.reset-button:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #40c4ff;
 }
