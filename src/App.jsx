@@ -1,5 +1,5 @@
-import Button  from "./Button.jsx"
-import ProfilePicture from "./ProfilePicture.jsx";
+import DigitalClock  from "./DigitalClock.jsx"
+
 
 
 
@@ -11,7 +11,7 @@ function App() {
 
    
 
-    <ProfilePicture/>
+    <DigitalClock/>
 
    
 

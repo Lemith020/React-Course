@@ -1,21 +1,45 @@
-.welcome-message{
-  font-size:2.eem;
-  background-color: lightgreen;
-  color:white;
-  padding:10px;
-  border-radius:5px;
-  margin: 0;
+body{
+
+background-image:url(assets/background.jpg);
+
+background-position:center;
+
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+margin:0;
+
+
+display:flex;
+justify-content:center;
+min-height:100vh;
+align-items: center;
+
+
+
 
 
 }
 
-.login-prompt{
+.clock-container{
 
-  font-size:2.eem;
-  background-color: red;
-  color:white;
-  padding:10px;
-  border-radius:5px;
-  margin: 0;
+  backdrop-filter:blur(5px);
+  width:100vw;
+  padding:10px 0;
+
+
+
+}
+
+.clock{
+
+color:white;
+font-size:6rem;
+font-weight:bold;
+font-family:monospace;
+text-shadow:30px 3px 5px hsla(0,0% ,0.75);
+text-align:center;
+
+
 
 }
